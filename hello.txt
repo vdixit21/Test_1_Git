@@ -2,4 +2,4 @@ hello, git
 This is my first Git adventure
 
 
-I am trying to see if there's a changeday4: Encountered a bug
+I am trying to see if there's a change
